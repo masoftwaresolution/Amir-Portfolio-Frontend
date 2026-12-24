@@ -142,11 +142,15 @@ if (!reduceMotion) {
 // On your computer (Live Server) the form talks to your local backend.
 // On the live website it uses the deployed backend URL below.
 // >>> BEFORE DEPLOYING: replace YOUR-BACKEND-URL with your real backend address. <<<
+
 const IS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+
 const API_URL = IS_LOCAL
   ? 'http://localhost:5000/api/contact'
-  : 'https://YOUR-BACKEND-URL/api/contact';
-const CONTACT_EMAIL = 'amircodedeveloper@gmail.com'; // shown to visitors if sending fails
+  : 'https://amir-portfolio-backend-production.up.railway.app/api/contact';
+
+const CONTACT_EMAIL = 'amircodedeveloper@gmail.com';
+
 
 const form = $('#contactForm'), status = $('#formStatus'), sendBtn = $('#sendBtn'), sendLabel = $('.label', sendBtn);
 const fields = $$('.field', form);
