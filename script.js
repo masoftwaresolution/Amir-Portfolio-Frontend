@@ -10,7 +10,7 @@ const PROJECTS = [
     title: 'Business Website',
     desc: 'A professional business website showcasing company services, information and contact details.',
     tags: ['HTML', 'Tailwind CSS', 'JavaScript'],
-    image: 'images/Centric.png',
+    image: 'Images/Centric.png',
     demo: 'https://centric-design-studio-website.vercel.app/',
     github: 'https://github.com/masoftwaresolution/Centric-Design-Studio-Website'
   },
@@ -18,7 +18,7 @@ const PROJECTS = [
     title: 'Real Estate Website',
     desc: 'A modern property website featuring property listings, search functionality and responsive design.',
     tags: ['HTML', 'Tailwind CSS', 'JavaScript'],
-    image: 'images/Realestate.png',
+    image: 'Images/Realestate.png',
     demo: 'https://usa-real-estate-website.vercel.app/',
     github: 'https://github.com/masoftwaresolution/usa-real-estate-website'
   },
@@ -26,7 +26,7 @@ const PROJECTS = [
     title: 'Restaurant Website',
     desc: 'A stylish restaurant website featuring food menus, restaurant information and responsive layouts.',
     tags: ['HTML', 'Tailwind CSS', 'JavaScript'],
-    image: 'images/Resturent.png',
+    image: 'Images/Resturent.png',
     demo: 'https://mimis-restaurant-website.vercel.app/',
     github: 'https://github.com/masoftwaresolution/Mimi-s-Cafe-'
   },
